@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Beacon Suite — Fast, Ad-Free Android &amp; Android TV Apps</title>
+<style>
+  :root { --bg:#090D16; --card:#111827; --border:#1F2937; --emerald:#10B981; --emerald-lt:#34D399; --gold:#FACC15; --text:#F8FAFC; --muted:#94A3B8; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  .wrap { max-width:1080px; margin:0 auto; padding:32px 20px 64px; }
+  header { text-align:center; padding:36px 16px 44px; }
+  .pill { display:inline-block; background:#065F46; color:var(--emerald-lt); font-weight:700; font-size:13px; padding:6px 14px; border-radius:999px; margin-bottom:14px; letter-spacing:.3px; }
+  h1 { font-size:clamp(2rem,5vw,3.1rem); font-weight:800; letter-spacing:-.02em; margin-bottom:12px; }
+  h1 span { color:var(--emerald-lt); }
+  .lead { max-width:660px; margin:0 auto; color:var(--muted); font-size:1.08rem; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:22px; margin-top:24px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:24px; display:flex; flex-direction:column; justify-content:space-between; transition:transform .18s,border-color .18s; }
+  .card:hover { transform:translateY(-3px); border-color:var(--emerald); }
+  .top { display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; }
+  .badge { background:#1E293B; color:var(--emerald-lt); font-size:12px; font-weight:700; padding:4px 10px; border-radius:8px; }
+  .tv-tag { background:#1E3A8A; color:#93C5FD; font-size:11px; font-weight:700; padding:4px 9px; border-radius:8px; }
+  h2 { font-size:1.45rem; margin-bottom:8px; }
+  .desc { color:var(--muted); font-size:.95rem; margin-bottom:16px; }
+  ul { list-style:none; margin-bottom:20px; }
+  li { font-size:.92rem; color:#E2E8F0; padding:4px 0; }
+  li::before { content:"✓ "; color:var(--emerald-lt); font-weight:700; }
+  .actions { display:flex; flex-direction:column; gap:10px; }
+  .btn { display:block; text-align:center; background:var(--emerald); color:#042F2E; font-weight:800; text-decoration:none; padding:12px 16px; border-radius:12px; font-size:.96rem; }
+  .btn:hover { background:var(--emerald-lt); }
+  .sub-row { display:flex; justify-content:space-between; align-items:center; background:#0B1220; border:1px solid var(--border); border-radius:10px; padding:8px 12px; font-size:.84rem; color:var(--muted); }
+  .code { color:var(--gold); font-weight:800; font-family:monospace; font-size:.95rem; }
+  .repo-link { color:var(--emerald-lt); text-decoration:none; font-weight:600; }
+  .banner { margin-top:36px; background:linear-gradient(135deg,#0B192C,#111827); border:1px solid #1E3A8A; border-radius:18px; padding:24px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:16px; }
+  footer { text-align:center; margin-top:48px; color:var(--muted); font-size:.86rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="pill">7-DAY FREE TRIAL • ZERO ADS • BUILT-IN AUTO-UPDATES</div>
+    <h1>The <span>Beacon Suite</span> for Android &amp; TV</h1>
+    <p class="lead">Fast, lightweight Kotlin &amp; Jetpack Compose apps built for UK &amp; global releases, live football TV schedules, and real-time UK petrol &amp; EV charging rates.</p>
+  </header>
+  <section class="grid">
+    <article class="card">
+      <div>
+        <div class="top">
+          <span class="badge" id="ver-watch">WatchBeacon v1.7</span>
+          <span class="tv-tag">Android + TV</span>
+        </div>
+        <h2>🎬 WatchBeacon</h2>
+        <p class="desc">UK &amp; US Cinema, Digital VOD, US &amp; UK TV schedules, and full Boxing fight cards (Main Event, Co-Main &amp; Undercard) with 1-tap calendar alerts.</p>
+        <ul>
+          <li>Android TV &amp; Fire TV Leanback launcher + D-pad focus</li>
+          <li>Auto-scrolls straight to today's cinema &amp; VOD releases</li>
+          <li>Automated 6-hourly Boxing PPV &amp; undercard updates</li>
+          <li>On-device watchlist notifications &amp; JSON backup</li>
+        </ul>
+      </div>
+      <div class="actions">
+        <a class="btn" id="apk-watch" href="https://github.com/Marcus-070865/WatchBeacon-android/releases/latest">Download WatchBeacon APK</a>
+        <div class="sub-row">
+          <span>TV Downloader Code: <span class="code">2011327</span></span>
+          <a class="repo-link" href="https://github.com/Marcus-070865/?tab=repositories">GitHub →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div>
+        <div class="top">
+          <span class="badge" id="ver-kickoff">KickoffBeacon v1.2</span>
+          <span class="tv-tag">Android</span>
+        </div>
+        <h2>⚽ KickoffBeacon</h2>
+        <p class="desc">Live football fixtures, 7 top leagues &amp; tables, UK TV broadcaster guide, and 3pm blackout global broadcast coverage.</p>
+        <ul>
+          <li>One-tap "📺 On UK TV" filter (Sky, TNT, BBC, ITV, Amazon)</li>
+          <li>Live league standings &amp; matchday kickoff alerts</li>
+          <li>Favourite club tracking with zero account sign-up</li>
+          <li>Built-in 1-tap GitHub Release auto-updater</li>
+        </ul>
+      </div>
+      <div class="actions">
+        <a class="btn" id="apk-kickoff" href="https://github.com/Marcus-070865/kickoffbeacon-android/releases/latest">Download KickoffBeacon APK</a>
+        <div class="sub-row">
+          <span>Direct Latest Release</span>
+          <a class="repo-link" href="https://github.com/Marcus-070865/?tab=repositories">GitHub →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div>
+        <div class="top">
+          <span class="badge" id="ver-fuel">FuelBeacon v1.2</span>
+          <span class="tv-tag">UK Fuel + EV</span>
+        </div>
+        <h2>⛽ FuelBeacon</h2>
+        <p class="desc">Real-time UK forecourt petrol/diesel prices and EV rapid &amp; destination charger rates across all 23 UK networks.</p>
+        <ul>
+          <li>Side-by-side Petrol (E10) &amp; Diesel (B7) breakdown</li>
+          <li>50L tank savings &amp; extra-cost comparison vs local avg</li>
+          <li>Allstar &amp; bp pulse filters + live bay availability</li>
+          <li>1-tap GPS search &amp; Google Maps / Waze navigation</li>
+        </ul>
+      </div>
+      <div class="actions">
+        <a class="btn" id="apk-fuel" href="https://github.com/Marcus-070865/fuelbeacon-android/releases/latest">Download FuelBeacon APK</a>
+        <div class="sub-row">
+          <span>Direct Latest Release</span>
+          <a class="repo-link" href="https://github.com/Marcus-070865/?tab=repositories">GitHub →</a>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section class="banner">
+    <div>
+      <h3 style="font-size:1.2rem;margin-bottom:4px;">Simple, Fair Pricing — Try Free for 7 Days</h3>
+      <p style="color:var(--muted);font-size:.93rem;">Every Beacon Suite app includes a full 7-day free trial, zero third-party ads, and an optional one-time <strong>£3.00 Pro unlock</strong> via Stripe.</p>
+    </div>
+    <a class="btn" style="min-width:210px;" href="https://github.com/Marcus-070865/?tab=repositories">View All Repositories</a>
+  </section>
+
+  <footer>Built with Kotlin &amp; Jetpack Compose by Marcus-070865 • Automatic release sync via GitHub API</footer>
+</div>
+
+<script>
+const apps = [
+  { repo: "WatchBeacon-android", name: "WatchBeacon", verId: "ver-watch", apkId: "apk-watch" },
+  { repo: "kickoffbeacon-android", name: "KickoffBeacon", verId: "ver-kickoff", apkId: "apk-kickoff" },
+  { repo: "fuelbeacon-android", name: "FuelBeacon", verId: "ver-fuel", apkId: "apk-fuel" }
+];
+apps.forEach(async (a) => {
+  try {
+    const res = await fetch(`https://api.github.com/repos/Marcus-070865/${a.repo}/releases/latest`);
+    if (!res.ok) return;
+    const data = await res.json();
+    if (data.tag_name) document.getElementById(a.verId).textContent = `${a.name} ${data.tag_name}`;
+    const apk = (data.assets || []).find(x => x.name && x.name.endsWith(".apk"));
+    if (apk && apk.browser_download_url) document.getElementById(a.apkId).href = apk.browser_download_url;
+  } catch (_) {}
+});
+</script>
+</body>
+</html>
