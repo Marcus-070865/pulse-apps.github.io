@@ -115,6 +115,29 @@
         </div>
       </div>
     </article>
+    <article class="card">
+      <div>
+        <div class="top">
+          <span class="badge" id="ver-mot">MOTPulse v1.7</span>
+          <span class="tv-tag" style="background:#065F46;color:#34D399;">Mobile</span>
+        </div>
+        <h2>🚗 MOTPulse</h2>
+        <p class="desc">UK MOT, Tax &amp; Insurance Tracker, Repair Cost Estimator, Local Garages with Reviews &amp; One-Click Directions, Roadside SOS, and Accident Evidence Folder.</p>
+        <ul>
+          <li>DVSA MOT, tax &amp; insurance expiry countdowns + policy number</li>
+          <li>Independent vs. Main Dealer repair costs &amp; MOT advisory decoder</li>
+          <li>Local UK garages with Google Reviews &amp; 1-click Maps directions</li>
+          <li>Roadside SOS + Accident Evidence Folder (Camera, GPS &amp; witnesses)</li>
+        </ul>
+      </div>
+      <div class="actions">
+        <a class="btn" id="apk-mot" href="https://github.com/Marcus-070865/MOTRepairs-android/releases/latest/download/app-release.apk">Download MOTPulse v1.7 APK</a>
+        <div class="sub-row">
+          <span>UK Drivers &amp; Roadside</span>
+          <a class="repo-link" href="https://github.com/Marcus-070865/MOTRepairs-android">GitHub →</a>
+        </div>
+      </div>
+    </article>
   </section>
 
   <section class="banner">
@@ -132,7 +155,8 @@
 const apps = [
   { repo: "WatchBeacon-android", name: "WatchBeacon", verId: "ver-watch", apkId: "apk-watch" },
   { repo: "kickoffbeacon-android", name: "KickoffBeacon", verId: "ver-kickoff", apkId: "apk-kickoff" },
-  { repo: "FuelBeacon-android", name: "FuelBeacon", verId: "ver-fuel", apkId: "apk-fuel" }
+  { repo: "FuelBeacon-android", name: "FuelBeacon", verId: "ver-fuel", apkId: "apk-fuel" },
+  { repo: "MOTRepairs-android", name: "MOTPulse", verId: "ver-mot", apkId: "apk-mot" }
 ];
 apps.forEach(async (a) => {
   try {
