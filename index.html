@@ -95,7 +95,7 @@
     <article class="card">
       <div>
         <div class="top">
-          <span class="badge" id="ver-fuel">FuelBeacon v1.4</span>
+          <span class="badge" id="ver-fuel">FuelBeacon v1.5</span>
           <div style="display:flex;flex-direction:column;align-items:flex-end;gap:4px;"><span class="tv-tag">Android TV</span><span class="tv-tag" style="background:#065F46;color:#34D399;">Mobile</span></div>
         </div>
         <h2>⛽ FuelBeacon</h2>
@@ -108,7 +108,7 @@
         </ul>
       </div>
       <div class="actions">
-        <a class="btn" id="apk-fuel" href="https://github.com/Marcus-070865/fuelbeacon-android/releases/latest">Download FuelBeacon APK</a>
+        <a class="btn" id="apk-fuel" href="https://github.com/Marcus-070865/FuelBeacon-android/releases/latest">Download FuelBeacon APK</a>
         <div class="sub-row">
           <span>TV Downloader Code: <strong style="color:#F97316;">8559798</strong></span>
           <a class="repo-link" href="https://github.com/Marcus-070865/FuelBeacon-android">GitHub →</a>
@@ -132,7 +132,7 @@
 const apps = [
   { repo: "WatchBeacon-android", name: "WatchBeacon", verId: "ver-watch", apkId: "apk-watch" },
   { repo: "kickoffbeacon-android", name: "KickoffBeacon", verId: "ver-kickoff", apkId: "apk-kickoff" },
-  { repo: "fuelbeacon-android", name: "FuelBeacon", verId: "ver-fuel", apkId: "apk-fuel" }
+  { repo: "FuelBeacon-android", name: "FuelBeacon", verId: "ver-fuel", apkId: "apk-fuel" }
 ];
 apps.forEach(async (a) => {
   try {
@@ -141,7 +141,9 @@ apps.forEach(async (a) => {
     const data = await res.json();
     if (data.tag_name) document.getElementById(a.verId).textContent = `${a.name} ${data.tag_name}`;
     const apk = (data.assets || []).find(x => x.name && x.name.endsWith(".apk"));
-    if (apk && apk.browser_download_url) document.getElementById(a.apkId).href = apk.browser_download_url;
+    const btnEl = document.getElementById(a.apkId);
+      if (btnEl && data.tag_name) btnEl.textContent = `Download ${a.name} ${data.tag_name} APK`;
+      if (btnEl && apk && apk.browser_download_url) btnEl.href = apk.browser_download_url;
   } catch (_) {}
 });
 </script>
